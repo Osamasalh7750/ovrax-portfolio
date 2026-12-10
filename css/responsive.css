@@ -207,3 +207,6 @@
     padding: 20px 16px;
   }
 }
+
+/* OVRAX mobile overflow fix */
+@media (max-width:768px){html,body{max-width:100%;overflow-x:clip}.nav-list{flex-wrap:wrap;max-width:100%}.navbar-container{flex-wrap:wrap}}

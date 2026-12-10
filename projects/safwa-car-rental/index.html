@@ -15,6 +15,18 @@
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/responsive.css">
   <link rel="stylesheet" href="css/rtl-ltr.css">
+<style>
+/* OVRAX mobile overflow fix */
+@media (max-width:768px){
+html,body{max-width:100%;overflow-x:clip}
+.nav-inner,.header-inner,.nav-container,.navbar-container{flex-wrap:wrap!important;row-gap:8px;justify-content:space-between}
+.nav-actions,.header-actions{flex-wrap:wrap!important;max-width:100%;min-width:0;gap:6px!important;justify-content:flex-end}
+.nav-actions .btn,.nav-actions .btn-gold,.header-actions .btn-sm,.btn-switch-admin{padding:6px 10px!important;font-size:.78rem!important}
+.header-search,.search-trigger-btn kbd{max-width:100%}
+.search-trigger-btn span,.search-trigger-btn kbd{display:none}
+img,video,svg,canvas,table{max-width:100%}
+}
+</style>
 </head>
 <body>
 <!-- شريط العودة العائم للموقع الرئيسي (OVRAX Return Bar) -->
