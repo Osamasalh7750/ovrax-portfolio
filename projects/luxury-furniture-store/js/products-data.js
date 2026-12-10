@@ -400,7 +400,7 @@ window.INITIAL_PRODUCTS = [
     reviewsCount: 48,
     images: [
       "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1540518614846-7ede433c4ef2?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1000&q=80",
       "https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=1000&q=80"
     ],
     description: "غرفة نوم متكاملة تجسد أبهى معايير الفخامة الإيطالية. تتضمن سرير كينج بظهر مبطن ومقوس، دولاب ملابس جرار 6 أبواب، تسريحة مع مرآة LED، و2 كومودينو وبنش سرير أمامي.",
@@ -431,7 +431,7 @@ window.INITIAL_PRODUCTS = [
     rating: 4.8,
     reviewsCount: 33,
     images: [
-      "https://images.unsplash.com/photo-1540518614846-7ede433c4ef2?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1000&q=80",
       "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1000&q=80"
     ],
     description: "تصميم سرير عصري فائق النعومة مع مظهر عائم وأقدام مخفية، وظهر سرير عريض مبطن بقماش البوكليه الدافئ يمنح غرفة النوم جواً من الاسترخاء.",
@@ -494,7 +494,7 @@ window.INITIAL_PRODUCTS = [
     reviewsCount: 40,
     images: [
       "https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1540518614846-7ede433c4ef2?auto=format&fit=crop&w=1000&q=80"
+      "https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=1000&q=80"
     ],
     description: "تسريحة أنيقة ومكتملة مع سطح رخامي أنيق و4 أدراج تخزين منظمة لمستحضرات التجميل، بالإضافة لمرآة ذكية تتيح التبديل بين إضاءة النهار، الأبيض، والأصفر الدافئ.",
     dimensions: "التسريحة: 120×45×78 سم | كرسي البف: 40×40×45 سم",
@@ -614,7 +614,7 @@ window.INITIAL_PRODUCTS = [
     reviewsCount: 23,
     images: [
       "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1540518614846-7ede433c4ef2?auto=format&fit=crop&w=1000&q=80"
+      "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1000&q=80"
     ],
     description: "يوضع أمام مقدمة السرير لإضفاء لمسة فندقية باذخة على غرفة النوم، مع مقعد وثير ومريح للجلوس أثناء ارتداء الملابس والأحذية.",
     dimensions: "الطول: 140 سم | العمق: 45 سم | الارتفاع: 46 سم",
@@ -981,7 +981,7 @@ window.INITIAL_PRODUCTS = [
     rating: 5.0,
     reviewsCount: 78,
     images: [
-      "https://images.unsplash.com/photo-1580481077195-c3a9927b74b7?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1000&q=80",
       "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1000&q=80"
     ],
     description: "الحل النهائي لآلام الظهر والرقبة وساعات العمل الطويلة؛ شبك كوري مهوى يمنع التعرق، دعم ديناميكي لفقرات القطنية، وأذرع 4D تتحرك في كافة الاتجاهات.",
@@ -1073,7 +1073,7 @@ window.INITIAL_PRODUCTS = [
     rating: 4.7,
     reviewsCount: 22,
     images: [
-      "https://images.unsplash.com/photo-1580481077195-c3a9927b74b7?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?auto=format&fit=crop&w=1000&q=80",
       "https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?auto=format&fit=crop&w=1000&q=80"
     ],
     description: "كرسي استقبال مثالي لغرفة العمل ومكتب الاجتماعات؛ قاعدة زلاجة كرومية توفر ثباتاً فائقاً وتنجيد جلدي وثير يعكس الاحترافية.",
@@ -1498,7 +1498,7 @@ window.INITIAL_PRODUCTS = [
     rating: 4.9,
     reviewsCount: 31,
     images: [
-      "https://images.unsplash.com/photo-1579783902614-a3fb3927b675?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1600121848594-d8644e57abab?auto=format&fit=crop&w=1000&q=80",
       "https://images.unsplash.com/photo-1600121848594-d8644e57abab?auto=format&fit=crop&w=1000&q=80"
     ],
     description: "مجموعة ثلاثية من اللوحات التشكيلية المطبوعة بألوان زيتية نسيجية بارزة، تضيف لمسة متحفية راقية على الجدار الرئيسي للصالون.",

@@ -355,7 +355,7 @@ window.MALL_DATA = {
       "floorId": 4,
       "description": "معاطف صوف ميرينو وكشمير، جاكيتات بافر عازلة وسترات جلدية تحميك بأناقة من أقسى درجات البرودة.",
       "badge": "15 منتجاً متاحاً",
-      "bannerImg": "https://images.unsplash.com/photo-1539533018447-63fcce667823?auto=format&fit=crop&w=1200&q=80"
+      "bannerImg": "https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?auto=format&fit=crop&w=1200&q=80"
     }
   ],
   "products": [
@@ -635,7 +635,7 @@ window.MALL_DATA = {
         "مسامير نحاسية مطروقة يدوياً",
         "متانة فائقة تدوم لعقود"
       ],
-      "imageUrl": "https://images.unsplash.com/photo-1542272604-780c96856592?auto=format&fit=crop&w=800&q=80"
+      "imageUrl": "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "men-06",
@@ -1300,7 +1300,7 @@ window.MALL_DATA = {
         "بطانة داخلية ساتان مطابقة",
         "طقم مكون من قطعتين متناسقتين بأناقة"
       ],
-      "imageUrl": "https://images.unsplash.com/photo-1591369822096-ffd140ec946f?auto=format&fit=crop&w=800&q=80"
+      "imageUrl": "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "women-03",
@@ -2174,7 +2174,7 @@ window.MALL_DATA = {
         "دنيم ناعم للغاية لا يزعج الطفل أثناء الجلوس",
         "جيوب متعددة لحفظ الألعاب الصغيرة"
       ],
-      "imageUrl": "https://images.unsplash.com/photo-1543854589-cb0405215c57?auto=format&fit=crop&w=800&q=80"
+      "imageUrl": "https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "kids-04",
@@ -2611,7 +2611,7 @@ window.MALL_DATA = {
         "جيب كانغارو واسع لتدفئة اليدين",
         "طباعة رسومات ثابتة ومقاومة للغسيل"
       ],
-      "imageUrl": "https://images.unsplash.com/photo-1543854589-cb0405215c57?auto=format&fit=crop&w=800&q=80"
+      "imageUrl": "https://images.unsplash.com/photo-1519457431-44ccd64a579b?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "kids-12",
@@ -4811,7 +4811,7 @@ window.MALL_DATA = {
         "قماش صوف كريب انسيابي وبارد",
         "قصة بنطال تزيد من طول القامة بشكل واضح"
       ],
-      "imageUrl": "https://images.unsplash.com/photo-1591369822096-ffd140ec946f?auto=format&fit=crop&w=800&q=80"
+      "imageUrl": "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "formal-08",
@@ -5029,7 +5029,7 @@ window.MALL_DATA = {
         "أزرار مجوهرات لؤلؤية محاطة بالذهب",
         "تنورة بقصة مستقيمة وساترة"
       ],
-      "imageUrl": "https://images.unsplash.com/photo-1591369822096-ffd140ec946f?auto=format&fit=crop&w=800&q=80"
+      "imageUrl": "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "formal-12",
@@ -6120,7 +6120,7 @@ window.MALL_DATA = {
         "حزام خصر يحدد القوام بنبل ووقار",
         "بطانة حريرية دافئة لا تثقل الحركة"
       ],
-      "imageUrl": "https://images.unsplash.com/photo-1539533018447-63fcce667823?auto=format&fit=crop&w=800&q=80"
+      "imageUrl": "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "winter-02",
@@ -6281,7 +6281,7 @@ window.MALL_DATA = {
         "ياقة عريضة تلف العنق بأناقة",
         "جيوب جانبية عميقة ودافئة"
       ],
-      "imageUrl": "https://images.unsplash.com/photo-1539533018447-63fcce667823?auto=format&fit=crop&w=800&q=80"
+      "imageUrl": "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "winter-05",
@@ -6445,7 +6445,7 @@ window.MALL_DATA = {
         "أكمام مبطنة بالساتان لسهولة الانزلاق على الملابس",
         "جيوب صدرية جانبية وأمامية واسعة"
       ],
-      "imageUrl": "https://images.unsplash.com/photo-1542272604-780c96856592?auto=format&fit=crop&w=800&q=80"
+      "imageUrl": "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "winter-08",
@@ -6608,7 +6608,7 @@ window.MALL_DATA = {
         "دفء صوف الكشمير الفاخر دون قيود الأكمام الضيقة",
         "ياقة درامية تبرز جمال الوجه"
       ],
-      "imageUrl": "https://images.unsplash.com/photo-1539533018447-63fcce667823?auto=format&fit=crop&w=800&q=80"
+      "imageUrl": "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "winter-11",
@@ -6824,7 +6824,7 @@ window.MALL_DATA = {
         "قصة مستقيمة تمنح رشاقة وأناقة ملكية",
         "دفء خفيف الوزن يتيح حركة مريحة طوال اليوم"
       ],
-      "imageUrl": "https://images.unsplash.com/photo-1539533018447-63fcce667823?auto=format&fit=crop&w=800&q=80"
+      "imageUrl": "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "winter-15",
